@@ -1,0 +1,33 @@
+name: smarthealth_mobile
+description: SmartHealth Diagnostics – AI-powered community screening app
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # State management
+  provider: ^6.1.1
+  # Local storage for offline
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  # Connectivity
+  connectivity_plus: ^5.0.2
+  # UI
+  google_fonts: ^6.1.0
+  # Icons
+  cupertino_icons: ^1.0.6
+
+  # ── Uncomment when Firebase is configured ──
+  # firebase_core: ^2.24.2
+  # firebase_auth: ^4.16.0
+  # cloud_firestore: ^4.14.0
+  # firebase_storage: ^11.6.0
+
+flutter:
+  uses-material-design: true
+  generate: true
